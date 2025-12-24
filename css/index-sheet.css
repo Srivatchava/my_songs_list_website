@@ -1,0 +1,67 @@
+body{
+    margin: 0px;
+}
+
+header{
+    background-color: aliceblue;
+    margin: none;
+    text-align: center;
+    padding: 10px;
+}
+
+.navbar ul{
+    list-style-type:none;
+    background-color: black;
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    /* justify-content: center; */
+    
+}
+.navbar a{
+    text-decoration: none;
+    color: white;
+    display: block; /*block increases the anchor clickable area and applies padding in all directions unlike inline*/
+    padding: 15px; 
+}
+
+.navbar a:hover{
+    color: green;
+}
+/*main related*/
+
+.songs {
+    display: flex;
+    flex-wrap:wrap;
+    min-height:60vh; 
+    gap: 20px;
+}
+.song{  
+    background-color: rgb(240, 240, 240);
+    display: block;
+    width: 220px;
+    height: 200px;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+    align-items: center;
+}
+
+.songs img{
+    height: 180px;
+    width: 180px;
+    border: solid;
+    border-radius: 3px;
+}
+/*footer related*/
+footer{
+    background-color: rgb(119, 118, 118);
+    height: 100px;
+}
+
+
+
+
+

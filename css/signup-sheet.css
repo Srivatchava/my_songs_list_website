@@ -1,0 +1,66 @@
+body{
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+}
+.navbar ul{
+    list-style-type:none;
+    background-color: black;
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    /* justify-content: center;    */
+}
+
+.navbar a{
+    text-decoration: none;
+    color: white;
+    display: block;
+    /* text-align: center; */
+    padding: 15px;
+}
+
+.navbar a:hover{
+    color: green;
+}
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+}
+main #title{
+    text-align: center;
+}
+.signupform{
+    /* align-self: center; */
+    min-height:40vh;
+    width: 40vh;
+    padding: 20px;
+
+    /* font-size: x-large; */
+    background-color: antiquewhite;
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+}
+
+.signupform .field{
+    display: flex;
+    flex-direction: column;
+} 
+
+.signupform .field label{
+    text-align: left;
+}
+
+.signupform #submit{
+     font-size: large;
+}  
+
+/*footer related*/
+footer{
+    background-color: rgb(119, 118, 118);
+    height: 100px;
+}
+

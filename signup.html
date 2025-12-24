@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signup</title>
+    <link rel="stylesheet" href="css/signup-sheet.css">
+</head>
+
+<body>
+    <nav>
+        <div class="navbar">
+            <ul>
+                <li><a href="index.html">fav songs</a></li>
+                <li><a href="signup.html"> sign up</a></li>
+                <li><a href="login.html">login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <form class="signupform">
+            <div id="title">
+                <h2>Signup</h2>
+            </div>
+            <div class="field"> 
+                <label id="fullname">fullname</label>
+                <input type="text" id="fullname" max="25" required>
+            </div>
+            <div class="field"><label id="userid">userid</label>
+                <input type="text" id="userid"  max="15" required>
+            </div>
+
+            <div class="field"> <label id="email">email</label>
+                <input type="email" id="email" required>
+            </div>
+
+            <div class="field">
+                <label id="dateofbirth">dateofbirth</label>
+                <input type="date" id="dateofbirth" required>
+            </div>
+
+            <div class="field"><label id="password">password</label>
+                <input type="password" id="password" required>
+            </div>
+
+            <div class="field">
+                <div class="gender">
+                    <label >gender:</label>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">female</label>
+                    <input type="radio" id="other" name="other" value="other">
+                    <label for="other">other</label>
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="preferences">lang preferences</label>  
+                <div class="dropdown">
+                 <select id="preferences">
+                    <option val="default">telugu</option>
+                    <option val="telugu">telugu</option>
+                    <option val="hindi">hindi</option>
+                    <option val="english">english</option>
+                 </select>
+                </div>
+            </div>
+
+            <div class="field"><input type="submit" id="submit"></div>
+
+        </form>
+    </main>
+     <footer>
+        <div>
+            <small>authour:sv</small>
+            <br>
+            <small>dang@.com</small>
+        </div>
+    </footer>
+
+</body>
+
+</html>
